@@ -38,7 +38,7 @@ This repository contains all analytic code for a multistage NLP pipeline that ex
 
 ```
 neiss_cvd/
-├── src/
+
 │   ├── 01_data_preprocessing.py       # NEISS data loading & age recoding
 │   ├── 02_stage1_rule_based_nlp.py    # Rule-based NLP + NegEx
 │   ├── 03_stage2_annotation_prep.py   # Annotation sample construction
@@ -49,10 +49,6 @@ neiss_cvd/
 │   ├── 08_model_evaluation.py         # AUROC/AUPRC/SHAP/calibration
 │   ├── 09_bertopic_clustering.py      # BERTopic + UMAP + HDBSCAN
 │   └── 10_statistical_analysis.py    # Survey-weighted regression + IPTW
-├── data/                              # Place NEISS 2023 public use file here
-├── outputs/                           # Model outputs and figures
-├── requirements.txt
-└── README.md
 ```
 
 ---
